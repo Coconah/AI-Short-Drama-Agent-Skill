@@ -30,11 +30,9 @@ Agent 会自动按照以下 5 个步骤推进剧情创作，并在同一上下�
    > “请读取 screenplay_writer 的 SKILL，我有一个关于‘赘婿逆袭重生’的短剧灵感，请按照工作流的 Step 0 开始帮我策划。”
 3. Agent 会接管后续的编剧流程，你需要做的就是在每个关键卡点给它拍板和反馈。
 
-## 💡 为什么不算是 MCP？
-
-本 Skill 属于**系统提示词编排 (System Prompt Engineering) 或上下文注入**，它赋予了 Agent 流程认知和角色限定规范。它**不是** Model Context Protocol (MCP)，因为它不涉及外接实时数据库或通过 JSON-RPC 强格式协议进行双向 API 握手数据通信。它是属于 Agent 内核认知层面的强化。
 
 ## 🤝 贡献与协议
 
 欢迎提交 Issue 和 Pull Request 来优化各阶段的 Prompt 话术设定。
 本项目采用 MIT 协议开源。
+
