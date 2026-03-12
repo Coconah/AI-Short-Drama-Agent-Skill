@@ -1,6 +1,6 @@
 # 🎬 爆款短剧 AI 编剧 Agent Skill
 
-这是一个专为 AI Agent（如 Cline, OpenDevin, AutoGPT 等）设计的 **短剧剧本创作万能工作流 Skill**。通过设定好这个 Skill，你的 Agent 将能够零代码、全自动地把一段干瘪的灵感，一步步孵化成专业的电影级拍摄剧本。
+这是一个专为 AI Agent 设计的 **短剧剧本创作万能工作流 Skill**。通过设定好这个 Skill，你的 Agent 将能够零代码、全自动地把一段干瘪的灵感，一步步孵化成专业的电影级拍摄剧本。
 
 ## 🌟 核心理念
 
@@ -35,4 +35,5 @@ Agent 会自动按照以下 5 个步骤推进剧情创作，并在同一上下�
 
 欢迎提交 Issue 和 Pull Request 来优化各阶段的 Prompt 话术设定。
 本项目采用 MIT 协议开源。
+
 
